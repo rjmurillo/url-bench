@@ -22,6 +22,12 @@
         "replacement"
       ],
       "automerge": true
+    },
+    {
+      "description": "Hold minor and patch updates to a 7 day publish probation before automerge (Richard's direction, 2026-12-29)",
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true,
+      "minimumReleaseAge": "7 days"
     }
   ]
 }
